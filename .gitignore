@@ -1,0 +1,18 @@
+# Secrets
+.env
+*.env.local
+
+# Local persistent data
+data/scenewise.db
+data/qdrant_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
