@@ -192,7 +192,6 @@ def main() -> None:
         render_settings(service, navigate)
 
 
-app=st.App(main)
-if__name__=="__main__":
-    app.run()
+if _name_ == "_main_":
+    main()
 
