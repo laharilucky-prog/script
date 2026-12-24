@@ -192,6 +192,6 @@ def main() -> None:
         render_settings(service, navigate)
 
 
-if__name__ == "__main__":
+if __name__ ==  "__main__":
     main()
 
